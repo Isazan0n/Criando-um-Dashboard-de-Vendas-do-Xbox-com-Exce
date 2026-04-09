@@ -64,7 +64,4 @@ Caso deseje replicar a estrutura de dados em outra ferramenta (e.g., Power BI, T
 *   As células na aba **C̳álculos** contêm as fórmulas que transformam os dados brutos da aba **B̳ases** em métricas de negócio.
 *   A aba **A̳ssets** contém a paleta de cores primária e secundária utilizada no design, o que é útil para manter a consistência visual em futuras atualizações ou expansões.
 
----
 
-**Autor:** Manus AI
-**Data:** Dezembro de 2025
